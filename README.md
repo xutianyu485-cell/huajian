@@ -22,11 +22,21 @@
 - 参数是设计值，还没有经过实机测试。续航 50 小时以上是理想条件下的估算，没有实测。
 - “网页管理”那一页的电脑画面是设计稿，现在还没有做到那个样子。
 
-## 版权
+## 许可
 
-© 2026 xutianyu485-cell，保留所有权利。详见 [COPYRIGHT.md](COPYRIGHT.md)。
+© 2026 xutianyu485-cell。设计内容按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)（署名、非商业性使用）授权：
 
-以后放出固件和硬件资料时，会另外附上开源许可。
+- **可以**：下载、转发、修改，再发布你改过的版本。
+- **需要**：署名，附上许可链接，并注明改了什么。
+- **不可以**：商用。想商用请先联系我。
+
+署名可以这样写：
+
+> 花笺 HUAJIAN，作者 xutianyu485-cell，https://github.com/xutianyu485-cell/huajian ，CC BY-NC 4.0
+
+“花笺 HUAJIAN”的名称和图形标志、画面里的第三方公路车不在授权范围内，详见 [COPYRIGHT.md](COPYRIGHT.md)。许可原文见 [LICENSE](LICENSE)。
+
+固件和硬件资料还没有放出来，以后会各自附上许可。
 
 ---
 

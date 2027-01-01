@@ -2,7 +2,7 @@
 
 © 2026 xutianyu485-cell
 
-这个仓库里我做的设计（详情页、折页、渲染图和文案），按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans) 分享给大家：欢迎修改和转发，带上出处、注明改动，不用于商业用途就好。许可原文见 [LICENSE](LICENSE)。
+这个仓库里我做的设计（详情页、折页、渲染图、设计手稿、示意图和文案），按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans) 分享给大家：欢迎修改和转发，带上出处、注明改动，不用于商业用途就好。许可原文见 [LICENSE](LICENSE)。
 
 ## 有几样不包括在内
 
